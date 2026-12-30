@@ -1,0 +1,507 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+    --navy: #081c2d;
+    --navy-light: #102b40;
+    --gold: #d6ad60;
+    --gold-light: #f1d69d;
+    --background: #f3f5f7;
+    --white: #ffffff;
+    --text: #263746;
+    --muted: #87929d;
+    --border: #e5e9ed;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+}
+
+.login-screen {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #061522, #18364a);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 410px;
+    padding: 38px;
+    background: white;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 20px 60px #0004;
+}
+
+.login-card h2,
+.brand h5,
+.welcome h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+.login-card p {
+    color: var(--muted);
+}
+
+.login-card label {
+    display: block;
+    text-align: left;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.login-card small {
+    display: block;
+    margin-top: 20px;
+    color: var(--muted);
+}
+
+.logo {
+    width: 54px;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    background: var(--gold);
+    color: var(--navy);
+    border-radius: 50%;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#app {
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 255px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 25px 17px;
+    background: var(--navy);
+    color: white;
+    overflow-y: auto;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 5px 25px;
+    border-bottom: 1px solid #ffffff20;
+}
+
+.brand .logo {
+    width: 45px;
+    height: 45px;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.brand h5 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.brand small {
+    color: var(--gold-light);
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.menu-heading {
+    margin: 28px 10px 12px;
+    color: #8e9ba6;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 4px 0;
+    border: 0;
+    border-radius: 7px;
+    background: transparent;
+    color: #c5d0d8;
+    text-align: left;
+    font-size: 13px;
+    transition: .2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #ffffff15;
+    color: var(--gold-light);
+}
+
+.nav-link.active {
+    border-left: 3px solid var(--gold);
+}
+
+.logout-btn {
+    width: 100%;
+    margin-top: 35px;
+    padding: 11px;
+    border: 1px solid #d6ad6070;
+    border-radius: 7px;
+    background: transparent;
+    color: var(--gold-light);
+}
+
+.main-content {
+    min-height: 100vh;
+    margin-left: 255px;
+    padding: 25px 32px 45px;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 5px 0 23px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--border);
+}
+
+.topbar small {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.topbar h3 {
+    margin: 3px 0 0;
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+}
+
+#todayText {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.menu-toggle {
+    display: none;
+    padding: 7px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: white;
+    color: var(--navy);
+}
+
+.welcome {
+    padding: 30px;
+    border-radius: 12px;
+    background: linear-gradient(120deg, var(--navy), #1b3c50);
+    color: white;
+}
+
+.welcome small {
+    color: var(--gold-light);
+    letter-spacing: 2px;
+    font-size: 10px;
+}
+
+.welcome h2 {
+    margin: 12px 0;
+    font-size: 29px;
+}
+
+.welcome p {
+    margin: 0;
+    color: #c3d0d8;
+    font-size: 13px;
+}
+
+.stat-card {
+    height: 100%;
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 4px 15px #102b4008;
+}
+
+.stat-card span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.stat-card h3 {
+    margin: 12px 0 0;
+    color: var(--navy);
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.section-header h3 {
+    margin: 0;
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+}
+
+.section-header p {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.content-box {
+    padding: 23px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0 4px 15px #102b4008;
+}
+
+.content-box h5 {
+    margin-bottom: 20px;
+    color: var(--navy);
+    font-weight: 700;
+}
+
+.form-control,
+.form-select {
+    min-height: 42px;
+    border-color: #dce2e7;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px #d6ad6020;
+}
+
+label {
+    margin-bottom: 7px;
+    color: #445563;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.btn-gold {
+    padding: 10px 17px;
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.btn-gold:hover {
+    border-color: var(--gold-light);
+    background: var(--gold-light);
+    color: var(--navy);
+}
+
+.table {
+    margin-bottom: 0;
+    vertical-align: middle;
+    font-size: 12px;
+}
+
+.table thead th {
+    padding: 13px 12px;
+    border-bottom: 1px solid #dce2e7;
+    background: #f5f7f9;
+    color: var(--navy);
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 13px 12px;
+    border-color: #edf0f2;
+}
+
+.action-btn {
+    padding: 6px 10px;
+    margin: 2px;
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+    background: white;
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.action-btn:hover {
+    background: var(--gold);
+}
+
+.delete-btn {
+    border-color: #e5b7b7;
+    color: #b42318;
+}
+
+.delete-btn:hover {
+    background: #b42318;
+    color: white;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.status-paid {
+    background: #e3f5e9;
+    color: #18743b;
+}
+
+.status-pending {
+    background: #fff0e4;
+    color: #a65312;
+}
+
+.status-partial {
+    background: #e9efff;
+    color: #3156a5;
+}
+
+.reminder-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.reminder-item:last-child {
+    border-bottom: 0;
+}
+
+.reminder-item b {
+    display: block;
+    color: var(--navy);
+    font-size: 13px;
+}
+
+.reminder-item small {
+    color: var(--muted);
+}
+
+.reminder-amount {
+    color: #a65312;
+    white-space: nowrap;
+}
+
+.modal-content {
+    border: 0;
+    border-radius: 12px;
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--border);
+}
+
+.modal-header h5 {
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+}
+
+@media (max-width: 900px) {
+    .sidebar {
+        left: -270px;
+        transition: .3s;
+    }
+
+    .sidebar.open {
+        left: 0;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-content {
+        padding: 15px;
+    }
+
+    .topbar {
+        flex-wrap: wrap;
+    }
+
+    .topbar h3 {
+        font-size: 20px;
+    }
+
+    #todayText {
+        width: 100%;
+        padding-left: 48px;
+    }
+
+    .welcome {
+        padding: 22px;
+    }
+
+    .welcome h2 {
+        font-size: 23px;
+    }
+
+    .section-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .content-box {
+        padding: 15px;
+    }
+
+    .login-card {
+        padding: 25px;
+    }
+}
+
+@media print {
+    .sidebar,
+    .topbar,
+    .btn {
+        display: none !important;
+    }
+
+    .main-content {
+        margin: 0;
+        padding: 0;
+    }
+}
